@@ -1,0 +1,20 @@
+# секреты
+.env
+
+# окружение и кэш Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# данные и логи
+data/
+logs/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
